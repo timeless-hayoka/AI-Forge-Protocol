@@ -1,5 +1,11 @@
 # AI Forge Protocol
 
+<p align="center">
+  <img src="docs/assets/phi-drift-mark.jpeg" alt="PHI//DRIFT carbon-fiber and orange company emblem" width="220" />
+</p>
+
+*A PHI//DRIFT portfolio project.*
+
 Most AI code assistants can draft something that looks right.
 The Forge is built for the part where that code has to survive contact with reality.
 
